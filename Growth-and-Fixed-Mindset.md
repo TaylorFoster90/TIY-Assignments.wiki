@@ -4,7 +4,7 @@
  * The "yet" theory - praise through process.
  * World is always changing, and having the growth mindset allows a brain to develop in an ever changing environment.
 
-## Fixed Mindset
+# Fixed Mindset
  * When a student believes that they only have a certain capacity for development. "born with certain skills"
  * Person with fixed mindset believes when a question is answered incorrect their intelligence was up for judgement and has failed.
  * Effort and difficulty make person feel dumb and feel like giving up.
