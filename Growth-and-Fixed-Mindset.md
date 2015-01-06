@@ -20,4 +20,12 @@
 * Introduction to the fixed mindset(when a student thinks they only have a certain capacity for development)
 * Introduction to argument that a student with a growth mindset will develop their abilities further than a student with a fixed mindset.
 
-####Body:
+#####Body:
+ * When student is taught the growth mindset, studies show they do better than a student who is over-praised for their success. Even a student who is not as "smart" as another, their abilities can develop further with a growth mindset.
+* "Yet" Theory - saying "not yet" instead of "fail" or "incomplete" will help the brain to think in a new way that it did not before.
+* With a fixed mindset, poor results returns "I'm not good enough" or "I've lost my capabilities"
+* With a growth mindset, poor results turn into stronger effort and harder work.
+
+#####Conclusion:
+* Wrap up point
+* World is ever changing, and the mind must change with it.
