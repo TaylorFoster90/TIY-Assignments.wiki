@@ -16,8 +16,8 @@
 ## Growth and Fixed Mindset Essay
 
 #####Introduction:
-*Introduction to the growth mindset(when a student believes that their abilities can be developed)
-*Introduction to the fixed mindset(when a student thinks they only have a certain capacity for development)
-*Introduction to argument that a student with a growth mindset will develop their abilities further than a student with a fixed mindset.
+* Introduction to the growth mindset(when a student believes that their abilities can be developed)
+* Introduction to the fixed mindset(when a student thinks they only have a certain capacity for development)
+* Introduction to argument that a student with a growth mindset will develop their abilities further than a student with a fixed mindset.
 
 ####Body:
