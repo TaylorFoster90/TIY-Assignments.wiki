@@ -13,7 +13,7 @@
 
 - - -
 
-## Growth and Fixed Mindset Essay
+## Growth and Fixed Mindset Essay Outline
 
 #####Introduction:
 * Introduction to the growth mindset(when a student believes that their abilities can be developed)
