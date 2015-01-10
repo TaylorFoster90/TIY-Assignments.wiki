@@ -29,3 +29,9 @@
 #####Conclusion:
 * Wrap up point
 * World is ever changing, and the mind must change with it.
+
+## Growth Mindset Essay
+#####Draft 1
+Learning is not always an easy thing, and not everyone feels as though they are capable of learning or accomplishing certain things. There is where the growth mindset comes in. A *growth* mindset is when a student believes within themselves that they can accomplish anything they put their minds to as long as they try. On the other end, a *fixed* mindset is when a student believes they only have a certain capacity for development. Having a growth mindset will highly increase development in comparison to a fixed mindset, and studies have shown this.
+
+You do not need to be "born with certain talents" in order to develop and learn. Studies have proved that if a student with a growth mindset 
